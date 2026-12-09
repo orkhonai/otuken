@@ -1,0 +1,8 @@
+{
+  "test": "umask 022 && ./test/all",
+  "merge": "squash",
+  "risk": {
+    "high": ["migrations/**", "install/**", "ci/**", "engine/guard.py", "engine/breakglass.py", "engine/install.py", "engine/release.py", "default/guard-policy.json"],
+    "low": ["docs/**", "manual/**"]
+  }
+}
